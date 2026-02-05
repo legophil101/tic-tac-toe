@@ -44,13 +44,13 @@ The game uses a single list to represent the 3x3 board. The main loop:
 ## 📝 Example Gameplay
 
 ```text
- X | O | X 
+ X | O | O
 ---+---+---
- O | X |   
+   | X |  
 ---+---+---
-   |   | O 
+   |   | X
 
-Player O wins! 🎉
+Player X wins! 🎉
 ```
 
 ---
